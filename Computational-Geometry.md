@@ -1,6 +1,6 @@
 17.1 Robust Geometric Primitives
 
-- geometric degeneracy 즤ㅓㅁㅐ트릑 더 ㅈㅐ너렀ㅣ
+- geometric degeneracy 즤ㅓㅁㅐㅌ릑 더 ㅈㅐ너렀ㅣ
 
 > In mathematics, a degenerate case is a limiting case in which an element of a class of objects is qualitatively different from the rest of the class and hence belongs to another, usually simpler, class. Degeneracy is the condition of being a degenerate case.
 https://en.wikipedia.org/wiki/Degeneracy_(mathematics)
