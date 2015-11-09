@@ -6,3 +6,7 @@
 https://en.wikipedia.org/wiki/Degeneracy_(mathematics)
 
 - numerical stability 뉴(ㅁㅐ)릮얼 ㅅ태(ㅂ읠)럴희
+
+
+
+<< [[The Algorithm Design Manual]]
