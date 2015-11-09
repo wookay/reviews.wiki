@@ -1,4 +1,4 @@
-17.1 Robust Geometric Primitives
+### 17.1 Robust Geometric Primitives
 
   - geometric degeneracy 즤ㅓ(ㅁㅐㅌ)릑 더 (ㅈㅐ)너렀ㅣ
 
@@ -15,10 +15,40 @@ https://en.wikipedia.org/wiki/Degeneracy_(mathematics)
     - Double precision reals
     - Arbitrary precision arithmetic
 
-17.2 Convex Hull
-
+### 17.2 Convex Hull
   - Gift-wrapping https://en.wikipedia.org/wiki/Gift_wrapping_algorithm
   - half-spaces
     - half-plane intersection http://www.csie.ntnu.edu.tw/~u91029/Half-planeIntersection.html
+
+### 17.3 Triangulation
+
+### 17.4 Voronoi Diagrams
+  - Voronoi Diagram
+  - Delaunay Triangulation
+
+### 17.5 Nearest Neighbor Search
+
+### 17.6 Range Search
+
+### 17.7 Point Location
+
+### 17.8 Intersection Detection
+
+### 17.9 Bin Packing
+
+### 17.10 Medial-Axis Transform
+
+### 17.11 Polygon Partitioning
+
+### 17.12 Simplifying Polygons
+
+### 17.13 Shape Similarity
+
+### 17.14 Motion Planning
+
+### 17.15 Maintaining Line Arrangements
+
+### 17.16 Mikowski Sum
+
 
 << [[The Algorithm Design Manual]]
