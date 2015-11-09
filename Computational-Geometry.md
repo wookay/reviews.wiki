@@ -9,6 +9,7 @@ https://en.wikipedia.org/wiki/Degeneracy_(mathematics)
   - Fake it
   - Deal with it
 
+
 * numerical stability 뉴(ㅁㅐ)릮얼 ㅅ태(ㅂ읠)럴희
 
   - Integer arithmetic
