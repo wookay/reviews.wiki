@@ -5,4 +5,3 @@ The Algorithm Design Manual, 2nd Edition by Steven Skiena
 - 17 [[Computational Geometry]]
 
 
-<< [[The Algorithm Design Manual]]
