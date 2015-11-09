@@ -17,8 +17,12 @@ https://en.wikipedia.org/wiki/Degeneracy_(mathematics)
 
 ### 17.2 Convex Hull
   - Gift-wrapping https://en.wikipedia.org/wiki/Gift_wrapping_algorithm
+    - Jarvis's march
   - half-spaces
     - half-plane intersection http://www.csie.ntnu.edu.tw/~u91029/Half-planeIntersection.html
+
+
+#dog ear p569 2015.11.9
 
 ### 17.3 Triangulation
 
