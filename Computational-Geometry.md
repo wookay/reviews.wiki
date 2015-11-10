@@ -21,7 +21,7 @@ https://en.wikipedia.org/wiki/Degeneracy_(mathematics)
   - half-spaces
     - half-plane intersection http://www.csie.ntnu.edu.tw/~u91029/Half-planeIntersection.html
 
---#dog ear p569 2015.11.9--
+--dog ear p569 2015.11.9--
 
 ### 17.3 Triangulation
 
